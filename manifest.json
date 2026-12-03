@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "투자 인사이트",
+  "short_name": "투자 인사이트",
+  "description": "미국장 마감 기준 투자 지표와 관심 종목을 확인하는 대시보드",
+  "lang": "ko-KR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#10151d",
+  "theme_color": "#10151d",
+  "icons": [
+    {
+      "src": "/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
